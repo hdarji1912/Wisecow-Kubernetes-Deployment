@@ -1,1 +1,0 @@
-# Wisecow-Kubernetes-Deployment
