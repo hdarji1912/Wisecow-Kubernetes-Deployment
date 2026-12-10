@@ -1,0 +1,11 @@
+[2026-12-10 09:09:33] Application Health Monitoring Started
+[2026-12-10 09:09:33] Target URL: https://16.59.21.208.nip.io
+[2026-12-10 09:09:33] Check Interval: 30 seconds
+[2026-12-10 09:09:34] UP: Application is healthy | HTTP Status: 200
+[2026-12-10 09:10:04] UP: Application is healthy | HTTP Status: 200
+[2026-12-10 09:10:34] UP: Application is healthy | HTTP Status: 200
+[2026-12-10 09:11:04] UP: Application is healthy | HTTP Status: 200
+[2026-12-10 09:11:34] UP: Application is healthy | HTTP Status: 200
+[2026-12-10 09:12:04] UP: Application is healthy | HTTP Status: 200
+[2026-12-10 09:12:34] UP: Application is healthy | HTTP Status: 200
+[2026-12-10 09:13:04] UP: Application is healthy | HTTP Status: 200
