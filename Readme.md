@@ -26,11 +26,6 @@ The application is secured using HTTPS with Let's Encrypt certificates managed b
 - Implement Continuous Deployment to Kubernetes after successful image builds.
 
 ---
-## architecture 
-
-
-
----
 
 ## 2. Technology Stack
 
@@ -48,6 +43,11 @@ The application is secured using HTTPS with Let's Encrypt certificates managed b
 | Let's Encrypt | Free SSL/TLS certificates |
 | GitHub Actions | CI/CD automation |
 | GitHub Self-hosted Runner | Executes CI/CD pipeline on EC2 |
+
+---
+## architecture 
+
+![Wisecow Kubernetes Deployment Architecture](docs/images/architecture.png)
 
 ---
 
@@ -824,104 +824,101 @@ mkdir -p docs/screenshots
 ```
 
 ```
+## Screenshots
 
-### Screenshot 1 – AWS EC2 Instance
+### 1 – AWS EC2 Instance
 
 Show the running EC2 instance and its instance details.
 
 ![AWS EC2 Instance](docs/screenshots/01-aws-ec2-instance.png)
 
-### Screenshot 2 – Docker Image
+### 2 – Docker Image
 
 Show the successful Docker image build and image list.
 
 ![Docker Image](docs/screenshots/02-docker-image.png)
 
-### Screenshot 3 – Docker Container
+### 3 – Docker Container
 
 Show the running Wisecow Docker container.
 
 ![Docker Container](docs/screenshots/03-docker-container-running.png)
 
-### Screenshot 4 – Docker Hub Repository
+### 4 – Docker Hub Repository
 
 Show the published Wisecow Docker image.
 
 ![Docker Hub](docs/screenshots/04-docker-hub-repository.png)
 
-### Screenshot 5 – Kind Kubernetes Cluster
+### 5 – Kind Kubernetes Cluster
 
 Show the Kubernetes cluster and Ready node.
 
 ![Kind Cluster](docs/screenshots/05-kind-cluster.png)
 
-### Screenshot 6 – Kubernetes Deployment
+### 6 – Kubernetes Deployment
 
 Show the two application replicas running successfully.
 
 ![Kubernetes Deployment](docs/screenshots/06-kubernetes-deployment.png)
 
-### Screenshot 7 – Kubernetes Pods and Service
+### 7 – Kubernetes Pods and Service
 
 Show the Wisecow Pods and ClusterIP Service.
 
 ![Kubernetes Pods and Service](docs/screenshots/07-kubernetes-pods-service.png)
 
-### Screenshot 8 – NGINX Ingress Controller
+### 8 – NGINX Ingress Controller
 
 Show the running NGINX Ingress Controller and IngressClass.
 
 ![NGINX Ingress](docs/screenshots/08-nginx-ingress-controller.png)
 
-### Screenshot 9 – cert-manager
+### 9 – cert-manager
 
 Show the cert-manager components running.
 
 ![cert-manager](docs/screenshots/09-cert-manager-pods.png)
 
-### Screenshot 10 – ClusterIssuer Ready
+### 10 – ClusterIssuer Ready
 
 Show `letsencrypt-prod` with Ready=True.
 
 ![ClusterIssuer](docs/screenshots/10-cluster-issuer-ready.png)
 
-### Screenshot 11 – TLS Certificate Ready
+### 11 – TLS Certificate Ready
 
 Show `wisecow-tls` with Ready=True.
 
 ![TLS Certificate](docs/screenshots/11-certificate-ready.png)
 
-### Screenshot 12 – Ingress TLS Configuration
+### 12 – Ingress TLS Configuration
 
 Show the configured hostname and TLS Secret.
 
 ![Ingress TLS](docs/screenshots/12-ingress-tls-configuration.png)
 
-### Screenshot 13 – HTTPS Application
+### 13 – HTTPS Application
 
 Show the Wisecow application accessible through HTTPS in the browser.
 
 ![HTTPS Application](docs/screenshots/13-https-application.png)
 
-### Screenshot 14 – GitHub Actions Successful Workflow
+### 14 – GitHub Actions Successful Workflow
 
 Show all CI/CD workflow steps completed successfully.
 
 ![GitHub Actions](docs/screenshots/14-github-actions-success.png)
 
-### Screenshot 15 – Docker Hub Updated Image
+### 15 – Docker Hub Updated Image
 
 Show the latest image and commit-specific tag.
 
 ![Docker Hub Updated Image](docs/screenshots/15-docker-hub-updated-image.png)
 
-### Screenshot 16 – Kubernetes Continuous Deployment
+## Project Demonstration Video
 
-Show the updated image running in Kubernetes and successful rollout.
-
-![Kubernetes CD](docs/screenshots/16-kubernetes-cd-success.png)
-
-> Replace the screenshot placeholders with your actual screenshots. Keep the filenames consistent with the references above.
+[Watch Wisecow Kubernetes Deployment Demo](docs/videos/wisecow.mp4)
 
 ---
 
@@ -947,22 +944,8 @@ Wisecow-Kubernetes-Deployment/
 │
 └── docs/
     └── screenshots/
-        ├── 01-aws-ec2-instance.png
-        ├── 02-docker-image.png
-        ├── 03-docker-container-running.png
-        ├── 04-docker-hub-repository.png
-        ├── 05-kind-cluster.png
-        ├── 06-kubernetes-deployment.png
-        ├── 07-kubernetes-pods-service.png
-        ├── 08-nginx-ingress-controller.png
-        ├── 09-cert-manager-pods.png
-        ├── 10-cluster-issuer-ready.png
-        ├── 11-certificate-ready.png
-        ├── 12-ingress-tls-configuration.png
-        ├── 13-https-application.png
-        ├── 14-github-actions-success.png
-        ├── 15-docker-hub-updated-image.png
-        └── 16-kubernetes-cd-success.png
+    └── videos/
+        
 ```
 
 ---
