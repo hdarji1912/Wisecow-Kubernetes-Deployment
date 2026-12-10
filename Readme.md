@@ -191,6 +191,10 @@ Open:
 http://YOUR_EC2_PUBLIC_IP:4499
 ```
 
+## Without TLS web server with port = 4499 
+
+![ec2 server](images/ec2-port-4499.png)
+
 ### Stop the container
 
 ```bash
