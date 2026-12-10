@@ -1,0 +1,22 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: wisecow-ingress
+  namespace: wisecow
+spec:
+  ingressClassName: nginx
+  tls:
+    - hosts:
+        - 16.59.21.208.nip.io
+      secretName: wisecow-tls
+  rules:
+    - host: 16.59.21.208.nip.io
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: wisecow-service
+                port:
+                  number: 4499
