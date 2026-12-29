@@ -1,8 +1,6 @@
-# AccuKnox DevOps Trainee Assessment – Problem Statement 2
-
 ## Overview
 
-This project implements two objectives from Problem Statement 2 of the AccuKnox DevOps Trainee Practical Assessment using Bash scripting on Ubuntu Linux.
+This project implements two objectives using Bash scripting on Ubuntu Linux.
 
 ### Selected Objectives
 
@@ -142,7 +140,6 @@ Add the following code:
 #!/bin/bash
 
 # System Health Monitoring Script
-# AccuKnox DevOps Assessment
 
 LOG_FILE="./system-health.log"
 
@@ -329,7 +326,6 @@ Add the following code:
 #!/bin/bash
 
 # Application Health Checker
-# AccuKnox DevOps Assessment
 
 URL="$1"
 INTERVAL="${2:-30}"
@@ -531,7 +527,7 @@ Wisecow-Kubernetes-Deployment/
 
 ---
 
-# 8. Assessment Requirements Checklist
+# 8. Checklist
 
 ## Objective 1 – System Health Monitoring
 
@@ -557,7 +553,7 @@ Wisecow-Kubernetes-Deployment/
 
 # 9. Conclusion
 
-Successfully implemented two objectives from the AccuKnox DevOps Trainee Practical Assessment using Bash scripting on Ubuntu Linux.
+Successfully implemented two objectives using Bash scripting on Ubuntu Linux.
 
 **Objective 1:** System Health Monitoring Script monitors CPU, memory, disk usage, and running processes and generates alerts when configured thresholds are exceeded.
 
