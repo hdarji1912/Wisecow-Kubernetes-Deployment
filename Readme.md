@@ -1,11 +1,8 @@
 # Wisecow Application – Kubernetes Deployment with CI/CD and TLS
 
-## AccuKnox DevOps Trainee Practical Assessment
-
-**Problem Statement 1: Containerisation and Deployment of Wisecow Application on Kubernetes**
+**Containerisation and Deployment of Wisecow Application on Kubernetes**
 
 ---
-
 ## 1. Project Overview
 
 This project demonstrates the containerisation and deployment of the Wisecow application on a Kubernetes environment.
@@ -138,17 +135,7 @@ helm version
 
 # 5. Application Containerisation Using Docker
 
-### Clone the original Wisecow repository
-
-Original application repository:
-
-https://github.com/nyrahul/wisecow
-
-```bash
-git clone https://github.com/nyrahul/wisecow.git
-```
-
-The application source code and Dockerfile were prepared for containerisation in the assessment repository.
+The application source code and Dockerfile were prepared for containerisation in the repository.
 
 ### Build Docker image
 
@@ -819,8 +806,6 @@ curl -I https://16.59.21.208.nip.io
 
 # 14. Screenshots and Evidence
 
-Add actual screenshots from your implementation to the repository so that the assessment reviewer can verify the completed work.
-
 Create the screenshot directory:
 
 ```bash
@@ -951,7 +936,7 @@ Wisecow-Kubernetes-Deployment/
 
 ---
 
-# 16. Assessment Requirement Verification
+# 16. Verification
 
 | Problem Statement Requirement | Implementation |
 |---|---|
@@ -993,5 +978,3 @@ The application is exposed externally through the F5 NGINX Ingress Controller an
 A GitHub Actions CI/CD pipeline automates Docker image building, publishing to Docker Hub and deploying updated application versions to Kubernetes using a self-hosted runner.
 
 This implementation demonstrates practical experience with containerisation, Kubernetes orchestration, Helm, Ingress, TLS certificate management, Docker Hub and CI/CD automation.
-
-**End of Problem Statement 1.**
